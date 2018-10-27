@@ -1,3 +1,5 @@
 Welcome to the BootNOMP wiki!
 
-Just testing... Not sure if will use.
+Configuration instructions are under construction!
+
+**~ Sorry for the inconvenience!**
