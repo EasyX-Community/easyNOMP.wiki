@@ -1,4 +1,4 @@
-Welcome to the BootNOMP wiki!
+**Welcome to the BootNOMP wiki!**
 
 Configuration instructions are under construction!
 
