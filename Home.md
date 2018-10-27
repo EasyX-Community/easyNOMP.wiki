@@ -4,4 +4,4 @@ Configuration instructions are under construction!
 
 **Sorry for the inconvenience!**
 
-**[~LeshaCat](https://github.com/leshacat)**
+**~[LeshaCat](https://github.com/leshacat)**
